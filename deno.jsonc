@@ -1,0 +1,27 @@
+{
+  "name": "@fry69/deno-workspace-test",
+  "version": "1.0.0",
+  "exports": "./main.ts",
+  "tasks": {
+    "dev": "deno run --watch main.ts",
+    "test": "deno test --watch",
+    "check": "node ./node_modules/@manypkg/cli/dist/manypkg-cli.js check",
+    "fix": "node ./node_modules/@manypkg/cli/dist/manypkg-cli.js fix"
+  },
+  "workspace": ["./packages/*"],
+  "imports": {
+    "@manypkg/tools": "npm:@manypkg/tools@^4.0.0",
+    "@manypkg/find-root": "npm:@manypkg/find-root@^4.0.0",
+    "@manypkg/get-packages": "npm:@manypkg/get-packages@4.0.0",
+    "@manypkg/cli": "npm:@manypkg/cli@^0.4.0",
+    "@std/assert": "jsr:@std/assert@1"
+  },
+  "links": [
+    "../../GitHub/fry69/manypkg"
+    // "../../GitHub/fry69/manypkg/packages/cli",
+    // "../../GitHub/fry69/manypkg/packages/get-packages",
+    // "../../GitHub/fry69/manypkg/packages/tools",
+    // "../../GitHub/fry69/manypkg/packages/find-root"
+  ],
+  "nodeModulesDir": "manual"
+}
