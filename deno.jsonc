@@ -13,7 +13,13 @@
     "@manypkg/tools": "npm:@manypkg/tools@^4.0.0",
     "@manypkg/find-root": "npm:@manypkg/find-root@^4.0.0",
     "@manypkg/get-packages": "npm:@manypkg/get-packages@4.0.0",
-    "@manypkg/cli": "npm:@manypkg/cli@^0.4.0",
+
+    // First `deno install` without the `cli` package below
+    // Then `deno install` again with `cli` package uncommented
+    // Otherwise you will get this error:
+    // "Failed caching npm package '@manypkg/find-root@4.0.0'"
+
+    // "@manypkg/cli": "npm:@manypkg/cli@^0.4.0",
     "@std/assert": "jsr:@std/assert@1"
   },
   "links": [
