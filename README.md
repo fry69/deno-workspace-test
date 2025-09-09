@@ -11,7 +11,7 @@ Note: You will need to install dependencies in a specific order, see `deno.jsonc
 Sample interaction:
 
 ```shell
-$ dt check
+$ deno task check
 ```
 ```
 Task check node ./node_modules/@manypkg/cli/dist/manypkg-cli.js check
@@ -19,7 +19,7 @@ Task check node ./node_modules/@manypkg/cli/dist/manypkg-cli.js check
 ☔️ info the above errors may be fixable with yarn manypkg fix
 ```
 ```shell
-$ dt fix
+$ deno task fix
 Task fix node ./node_modules/@manypkg/cli/dist/manypkg-cli.js fix
 ☔️ success fixed workspaces!
 ```
